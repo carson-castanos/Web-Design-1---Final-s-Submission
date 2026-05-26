@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started — FrameFlow</title>
+    <meta name="description" content="Sign up for FrameFlow and start creating beautiful photo albums today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-logo">
+                <img src="Logo Transparent - Normal one.png" alt="FrameFlow Logo">
+                FrameFlow
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Pricing</a></li>
+                <li><a href="aboutUs.html">About</a></li>
+                <li><a href="form.html" class="active navbar-cta">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Form Section -->
+    <section class="section form-section" style="padding-top: 140px;">
+        <div class="form-container fade-in">
+            <h2>Start Your Free Trial</h2>
+            <p class="form-subtitle">14 days free. No credit card required. Cancel anytime.</p>
+
+            <form id="signupForm" action="submission.html" method="GET">
+
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                    <div class="error-message">Please enter your first name</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                    <div class="error-message">Please enter your last name</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    <div class="error-message">Please enter a valid email</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="plan">Choose Your Plan</label>
+                    <select id="plan" name="plan" required>
+                        <option value="" disabled selected>Select a plan...</option>
+                        <option value="starter">Starter — $5/mo</option>
+                        <option value="growth">Growth — $10/mo</option>
+                        <option value="professional">Professional — $15/mo</option>
+                        <option value="elite">Elite — $20/mo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Design Experience</label>
+                    <select id="experience" name="experience">
+                        <option value="" disabled selected>Your experience level...</option>
+                        <option value="beginner">Beginner — I've never designed before</option>
+                        <option value="some">Some — I've used basic tools</option>
+                        <option value="experienced">Experienced — I know my way around</option>
+                        <option value="pro">Professional — I'm a designer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="usecase">What will you primarily use FrameFlow for?</label>
+                    <select id="usecase" name="usecase">
+                        <option value="" disabled selected>Select a use case...</option>
+                        <option value="personal">Personal albums & memories</option>
+                        <option value="wedding">Wedding photography</option>
+                        <option value="portfolio">Professional portfolio</option>
+                        <option value="business">Client deliverables</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">Send me tips, updates, and new template announcements</label>
+                    </div>
+                </div>
+
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary">Create My Account →</button>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>FrameFlow</h3>
+                <p>Transforming the way people organize and present their photos.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">📸</a>
+                    <a href="#" aria-label="Facebook">👤</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="services.html">Pricing</a></li>
+                    <li><a href="aboutUs.html">Features</a></li>
+                    <li><a href="form.html">Get Started</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="aboutUs.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:hello@frameflow.com">hello@frameflow.com</a></li>
+                    <li><a href="#">310-555-0123</a></li>
+                    <li><a href="#">Sherman Oaks, CA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FrameFlow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
